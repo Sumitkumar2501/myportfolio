@@ -10,7 +10,7 @@ const educationData = [
     year: '2023 – 2027',
     description:
       'Pursuing a Bachelor of Technology in CSE with focus on full stack development, data structures, algorithms, and software engineering principles.',
-    highlights: ['MERN Stack Development', 'Data Structures & Algorithms', 'Object-Oriented Programming', 'Database Management','Computer Principle'],
+    highlights: ['MERN Stack Development', 'Data Structures & Algorithms', 'Object-Oriented Programming', 'Database Management','Computer Fundamentals'],
   },
     {
     degree: 'Intermediate',

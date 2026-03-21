@@ -18,8 +18,8 @@ const categories = [
     title: 'Programming Languages',
     color: 'from-[#00d4ff] to-[#0099cc]',
     skills: [
-      { name: 'C++', icon: <FaCode />, level: 100 }, // Swapped to FaCode for stability
-      { name: 'C', icon: <SiC />, level: 100 },
+      { name: 'C', icon: <FaCode />, level: 100 }, // Swapped to FaCode for stability
+      { name: 'C++', icon: <SiC />, level: 100 },
       { name: 'Java', icon: <FaJava />, level: 100 },
       { name: 'Python', icon: <SiPython />, level: 100 },
     ],

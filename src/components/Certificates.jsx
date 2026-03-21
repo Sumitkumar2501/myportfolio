@@ -19,22 +19,6 @@ const certificates = [
     link: 'https://files.lpu.in/umsweb/skilldevcourse/SkillDevelopmentCertificates/12319537_845_20_08_2025.pdf',
     color: 'from-[#7b61ff] to-[#ff6b6b]',
   },
-    {
-    title: 'The Bits and Bytes of Computer Network',
-    issuer: 'Coursera',
-    date: '24-09-2024',
-    image:'/certificates/bits.jpg',
-    link: 'https://coursera.org/share/1bdf592dddb5f45d5916bdb58015879a',
-    color: 'from-[#00ff88] to-[#00d4ff]',
-  },
-      {
-    title: 'Introduction to Hardware and Operating System',
-    issuer: 'Coursera',
-    date: '19-09-2024',
-    image:'/certificates/hardware.jpeg',
-    link: 'https://coursera.org/share/a16ba35e738d648b47a965c7fbd6a5a1',
-    color: 'from-[#00ff88] to-[#00d4ff]',
-  },
         {
     title: 'Packet Switching Network and Algorithms',
     issuer: 'Coursera',
@@ -46,24 +30,43 @@ const certificates = [
           {
     title: 'Fundamental of Network Communication',
     issuer: 'Coursera',
-    date: '2024',
-    image: '/certificates/netwrok.jpeg',
+    date: '20-10-2024',
+    image: '/certificates/network.jpeg',
     link: 'https://coursera.org/share/9253ca007b900511d928e8c9929fc8ac',
     color: 'from-[#00ff88] to-[#00d4ff]',
   },
-    {
+      {
+    title: 'The Bits and Bytes of Computer Network',
+    issuer: 'Coursera',
+    date: '24-09-2024',
+    image:'/certificates/bits.jpg',
+    link: 'https://coursera.org/share/1bdf592dddb5f45d5916bdb58015879a',
+    color: 'from-[#00ff88] to-[#00d4ff]',
+  },
+  
+  {
+    title: 'Introduction to Hardware and Operating System',
+    issuer: 'Coursera',
+    date: '19-09-2024',
+    image:'/certificates/hardware.jpeg',
+    link: 'https://coursera.org/share/a16ba35e738d648b47a965c7fbd6a5a1',
+    color: 'from-[#00ff88] to-[#00d4ff]',
+  },
+  
+  {
     title: 'Propulsive Communication Skills for Career Success',
     issuer: 'Lovely Professional University',
     date: '08-05-2024',
-    image: '/certificates/Engcommmunication.jpg',
+    image: '/certificates/Engcommunication.jpg',
     link: 'https://files.lpu.in/umsweb/skilldevcourse/SkillDevelopmentCertificates/12319537_403_06_14_2024.PDF',
     color: 'from-[#00ff88] to-[#00d4ff]',
   },
+  
   {
     title: 'The Complete Python Bootcamp from Zero to Hero in python',
     issuer: 'Udemy',
     date: '07-02-2024',
-    image:'/certificates/python.jpeg',
+    image:'/certificates/python.jpg',
     link: 'https://www.udemy.com/certificate/UC-f699dd93-22ea-43c1-af81-d5a122ecab25/',
     color: 'from-[#00ff88] to-[#00d4ff]',
   }

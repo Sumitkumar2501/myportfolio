@@ -27,7 +27,7 @@ const projects = [
     description:
       'A modern, responsive portfolio website with smooth animations, glassmorphism design, and particle effects.',
     tech: ['React', 'Tailwind CSS', 'Vite'],
-    github: 'https://github.com',
+    github: 'https://github.com/SumitKumar2501/myportfolio',
     live: '#',
     accent: 'from-[#ff6b6b] to-[#ee5a24]',
   }

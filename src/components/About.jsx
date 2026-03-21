@@ -1,4 +1,4 @@
-import { FaBook, FaCode, FaLaptopCode, FaServer, FaTools, FaUserGraduate } from 'react-icons/fa';
+import { FaBook, FaChalkboardTeacher, FaCode, FaLaptopCode, FaServer, FaSpeakap, FaTeamspeak, FaTools, FaUserGraduate } from 'react-icons/fa';
 import SectionTitle from './SectionTitle';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
@@ -12,7 +12,8 @@ export default function About() {
     { icon: <FaLaptopCode />, label: 'Full Stack', sub: 'MERN Stack' },
     { icon: <FaServer />, label: 'Backend Dev', sub: 'Node.js & Express' },
     { icon: <FaBook />, label: 'Computer Fundamental', sub: 'DBMS, Computer Network & Operating System' },
-    { icon: <FaTools />, label: 'Tools', sub: 'Git, Github, VS code, XAMPP & Postman' }
+    { icon: <FaTools />, label: 'Tools', sub: 'Git, Github, VS code, XAMPP & Postman' },
+    { icon: <FaChalkboardTeacher />, label: 'Soft Skill', sub: 'Team Collaboration, Team Player, Adaptibility, Time management' }
   ];
 
   return (

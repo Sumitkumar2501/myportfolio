@@ -80,14 +80,6 @@ export default function Hero() {
             <FaDownload /> Download Resume
           </a>
         </div>
-
-        {/* Scroll indicator */}
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-500">
-          <span className="text-xs tracking-widest uppercase">Scroll</span>
-          <div className="w-5 h-9 border-2 border-gray-500 rounded-full flex justify-center pt-2">
-            <div className="w-1 h-2.5 bg-[#00d4ff] rounded-full animate-bounce" />
-          </div>
-        </div>
       </div>
     </section>
   );
