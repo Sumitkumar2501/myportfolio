@@ -1,9 +1,9 @@
 import { FaFileDownload, FaEye } from 'react-icons/fa';
 import SectionTitle from './SectionTitle';
-import { useScrollReveal } from '../hooks/useScrollReveal';
+import { useMultiReveal } from '../hooks/useScrollReveal';
 
 export default function Resume() {
-  const ref = useScrollReveal();
+  const ref = useMultiReveal();
 
   return (
     <section id="resume" className="section-padding relative">
@@ -21,9 +21,9 @@ export default function Resume() {
             <FaFileDownload />
           </div>
 
-          <h3 className="text-xl font-bold text-white mb-2">Sumit Kumar</h3>
+          <h3 className="text-xl font-bold text-white mb-2">Resume</h3>
           <p className="text-gray-400 text-sm mb-8">
-            Full Stack Developer • B.Tech CSE • LPU Punjab
+
           </p>
 
           <div className="flex flex-wrap gap-4 justify-center">
@@ -45,7 +45,7 @@ export default function Resume() {
           </div>
 
           <p className="text-gray-500 text-xs mt-6">
-            Place your resume file as <code className="text-[#00d4ff]">public/resume.pdf</code>
+            <code className="text-[#00d4ff]"></code>
           </p>
         </div>
       </div>

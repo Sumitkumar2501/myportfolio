@@ -13,7 +13,7 @@ export default function About() {
     { icon: <FaServer />, label: 'Backend Dev', sub: 'Node.js & Express' },
     { icon: <FaBook />, label: 'Computer Fundamental', sub: 'DBMS, Computer Network & Operating System' },
     { icon: <FaTools />, label: 'Tools', sub: 'Git, Github, VS code, XAMPP & Postman' },
-    { icon: <FaChalkboardTeacher />, label: 'Soft Skill', sub: 'Team Collaboration, Team Player, Adaptibility, Time management' }
+    { icon: <FaChalkboardTeacher />, label: 'Soft Skill', sub: 'Team Player, Adaptibility, Time management' }
   ];
 
   return (

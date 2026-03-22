@@ -21,15 +21,6 @@ const projects = [
     github: 'https://github.com/Sumitkumar2501/ai_chatbot',
     live: '#',
     accent: 'from-[#00ff88] to-[#00d4ff]',
-  },
-  {
-    title: 'Portfolio Website',
-    description:
-      'A modern, responsive portfolio website with smooth animations, glassmorphism design, and particle effects.',
-    tech: ['React', 'Tailwind CSS', 'Vite'],
-    github: 'https://github.com/SumitKumar2501/myportfolio',
-    live: '#',
-    accent: 'from-[#ff6b6b] to-[#ee5a24]',
   }
 ];
 

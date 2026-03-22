@@ -236,6 +236,11 @@ body {
   50% { box-shadow: 0 0 40px rgba(0, 212, 255, 0.3); }
 }
 
+@keyframes glow-pulse-green {
+  0%, 100% { box-shadow: 0 0 12px rgba(0, 255, 136, 0.4); }
+  50% { box-shadow: 0 0 24px rgba(0, 255, 136, 0.7); }
+}
+
 @keyframes gradient-shift {
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }

@@ -8,7 +8,7 @@ import Projects from './components/Projects';
 import Education from './components/Education';
 import Certificates from './components/Certificates';
 import Achievements from './components/Achievements';
-import Experience from './components/Experience';
+import CodingProfiles from './components/CodingProfiles';
 import Resume from './components/Resume';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -26,7 +26,7 @@ export default function App() {
         <Education />
         <Certificates />
         <Achievements />
-        <Experience />
+        <CodingProfiles />
         <Resume />
         <Contact />
       </main>

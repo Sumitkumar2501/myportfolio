@@ -5,7 +5,7 @@ import {
 
 const socialLinks = [
   { icon: <FaGithub />, href: 'https://github.com/Sumitkumar2501', label: 'GitHub' },
-  { icon: <FaLinkedin />, href: 'https://www.linkedin.com/in/Sumitkumar2501', label: 'LinkedIn' },
+  { icon: <FaLinkedin />, href: 'https://www.linkedin.com/in/sumit-kumar-04t', label: 'LinkedIn' },
   { icon: <FaEnvelope />, href: 'mailto:sumit202225@gmail.com', label: 'Email' },
 ];
 

@@ -7,12 +7,13 @@ const educationData = [
     degree: 'B.Tech in Computer Science Engineering',
     school: 'Lovely Professional University',
     location: 'Punjab, India',
-    year: '2023 – 2027',
+    year: '2023 – present',
+    current: true,
     description:
       'Pursuing a Bachelor of Technology in CSE with focus on full stack development, data structures, algorithms, and software engineering principles.',
-    highlights: ['MERN Stack Development', 'Data Structures & Algorithms', 'Object-Oriented Programming', 'Database Management','Computer Fundamentals'],
+    highlights: ['MERN Stack Development', 'Data Structures & Algorithms', 'Object-Oriented Programming', 'Database Management', 'Computer Fundamentals'],
   },
-    {
+  {
     degree: 'Intermediate',
     school: 'Woodbine Modern School',
     location: 'Darbhanga, Bihar',
@@ -52,7 +53,17 @@ export default function Education() {
           {educationData.map((edu, i) => (
             <div key={i} className="reveal relative pb-12 last:pb-0">
               {/* Timeline dot */}
-              <div className="timeline-dot" style={{ top: '6px' }} />
+              <div
+                className="timeline-dot"
+                style={{
+                  top: '6px',
+                  ...(edu.current && {
+                    background: '#00ff88',
+                    boxShadow: '0 0 16px rgba(0, 255, 136, 0.5)',
+                    animation: 'glow-pulse-green 2s ease-in-out infinite',
+                  }),
+                }}
+              />
 
               <div className="glass-card p-6">
                 <div className="flex items-start gap-4 mb-4">
